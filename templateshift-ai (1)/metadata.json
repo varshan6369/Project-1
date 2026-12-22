@@ -1,0 +1,6 @@
+{
+  "name": "TemplateShift AI",
+  "description": "Preserve exact document formatting, emblems, headers, footers, and locked names while rewriting topic-specific content using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
